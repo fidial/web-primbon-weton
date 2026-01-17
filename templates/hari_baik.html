@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Hari Baik</h2>
+
+<form method="post">
+    <input type="text" name="kegiatan" placeholder="Contoh: menikah, pindahan" required>
+    <button type="submit">Cari Hari Baik</button>
+</form>
+
+{% if rekomendasi %}
+<p>{{ rekomendasi }}</p>
+{% endif %}
+{% endblock %}

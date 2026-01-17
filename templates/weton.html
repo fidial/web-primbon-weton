@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Cek Weton</h2>
+
+<form method="post">
+    <input type="date" name="tanggal" required>
+    <button type="submit">Hitung</button>
+</form>
+
+{% if hasil %}
+<p>Hari: <b>{{ hasil.hari }}</b></p>
+<p>Pasaran: <b>{{ hasil.pasaran }}</b></p>
+<p>Neptu: <b>{{ hasil.neptu }}</b></p>
+{% endif %}
+{% endblock %}
